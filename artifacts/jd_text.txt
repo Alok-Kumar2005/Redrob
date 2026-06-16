@@ -1,0 +1,47 @@
+
+Senior AI Engineer founding team. 5 to 9 years total experience.
+Applied machine learning at product companies, not consulting firms.
+
+Core requirements:
+Production embeddings-based retrieval systems. sentence-transformers, OpenAI embeddings,
+BGE, E5 models. Embedding drift, index refresh, retrieval quality regression in production.
+
+Vector databases and hybrid search infrastructure. Pinecone, Weaviate, Qdrant, Milvus,
+FAISS, OpenSearch, Elasticsearch. Operational vector database experience at scale.
+
+Strong Python engineering. Production code quality. Code reviews. System design.
+
+Evaluation frameworks for ranking systems. NDCG, MRR, MAP, Mean Average Precision,
+Mean Reciprocal Rank. Offline benchmarks, online A/B testing, recruiter feedback loops.
+Offline to online correlation for ranking quality.
+
+Preferred additional experience:
+LLM fine-tuning. LoRA, QLoRA, PEFT, RLHF. Learning-to-rank models. XGBoost ranking.
+Neural learning to rank. HR technology, recruiting technology, talent intelligence.
+Distributed systems, large-scale inference optimization. Open source AI ML contributions.
+
+Role context:
+Hybrid retrieval system. BM25 plus dense retrieval. Re-ranking with cross-encoders.
+Candidate job description matching at scale. Semantic search for talent. RAG systems.
+MLOps, model serving, recommendation systems. Shipped ranking search recommendation
+to real users at meaningful scale. Startup product company experience.
+
+NOT a fit:
+Consulting only career. TCS Wipro Infosys Accenture Cognizant Capgemini.
+Pure research academic roles without production deployment.
+Computer vision speech recognition robotics without NLP information retrieval.
+Recent LangChain tutorial projects without pre-LLM ML experience.
+Marketing manager operations manager non-technical career with AI keyword stuffing.
+
+
+The ideal candidate for this Senior AI Engineer position is a seasoned expert with 5 to 9 years of experience in applied machine learning, specifically in product companies where they have developed and deployed production-ready solutions. They have a strong background in designing and implementing embeddings-based retrieval systems, leveraging cutting-edge technologies such as sentence-transformers, OpenAI embeddings, BGE, and E5 models. This candidate has hands-on experience in tackling complex challenges like embedding drift, index refresh, and retrieval quality regression in production environments, ensuring seamless and efficient information retrieval.
+
+With a solid foundation in vector databases and hybrid search infrastructure, this candidate has worked with a range of technologies including Pinecone, Weaviate, Qdrant, Milvus, FAISS, OpenSearch, and Elasticsearch. They possess operational experience with vector databases at scale, demonstrating their ability to manage and optimize large-scale systems. As a skilled Python engineer, they prioritize production code quality, actively participate in code reviews, and excel in system design, ensuring that their solutions are scalable, maintainable, and efficient.
+
+This candidate is well-versed in evaluation frameworks for ranking systems, including NDCG, MRR, MAP, and Mean Average Precision, and has experience with offline benchmarks, online A/B testing, and recruiter feedback loops. They understand the importance of correlating offline and online metrics to ensure ranking quality and have a keen eye for detail when it comes to optimizing system performance.
+
+In addition to their core skills, the ideal candidate may have experience with LLM fine-tuning using techniques like LoRA, QLoRA, PEFT, and RLHF, as well as learning-to-rank models, XGBoost ranking, and neural learning to rank. They may have worked in HR technology, recruiting technology, or talent intelligence, and have a deep understanding of distributed systems and large-scale inference optimization. A history of contributing to open-source AI and ML projects is also a plus.
+
+The role requires experience with hybrid retrieval systems, combining traditional BM25 with dense retrieval and re-ranking using cross-encoders. The candidate should be familiar with candidate job description matching at scale, semantic search for talent, and RAG systems. They should have shipped ranking search and recommendation systems to real users at a meaningful scale, preferably in a startup product company environment.
+
+This position is not a good fit for individuals with a career solely in consulting, pure research academic roles without production deployment experience, or those with a background in computer vision, speech recognition, or robotics without a focus on NLP and information retrieval. Recent LangChain tutorial projects without prior pre-LLM ML experience are also not sufficient, and non-technical careers with AI keyword stuffing are not relevant to this role.

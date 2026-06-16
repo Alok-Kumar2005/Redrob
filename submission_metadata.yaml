@@ -1,0 +1,81 @@
+# Redrob Hackathon — Submission Metadata
+# Fill in your team details before submitting.
+
+# ============================================================================
+# Team identity
+# ============================================================================
+team_name: "team_IIITM"
+
+primary_contact:
+  name: "Alok Kumar"
+  email: "ay747283@gmail.com"
+  phone: "+91-8090175358"
+
+team_members:
+  - name: "Alok Kumar"
+    email: "ay747283@gmail.com
+    role: "Student / Team Lead"
+
+# ============================================================================
+# Code and reproducibility
+# ============================================================================
+github_repo: "https://github.com/Alok-Kumar2005/Redrob"
+
+sandbox_link: "https://huggingface.co/spaces/oreo8090/redrob-ranker"
+
+reproduce_command: "python rank.py --candidates ./data/candidates.jsonl --out ./submission.csv"
+
+# ============================================================================
+# Compute environment
+# ============================================================================
+compute:
+  platform: "Local CPU machine"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.11"
+  os: "Windows / Linux / macOS"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: true
+  pre_computation_time_minutes: 5
+
+# ============================================================================
+# AI tools declaration
+# ============================================================================
+ai_tools_used:
+  - "Claude"
+  - "GitHub Copilot"
+
+ai_usage_summary: |
+  Used Claude for architecture discussion, scoring weight calibration, and code review.
+  Used Copilot for autocomplete during development.
+  No candidate data was fed to any LLM during ranking.
+  Groq (llama-3.3-70b) was used offline during setup to enrich the JD embedding text.
+  The ranking step (rank.py) makes zero API calls — all inference is local.
+
+# ============================================================================
+# Approach summary
+# ============================================================================
+methodology_summary: |
+  Hybrid rule + semantic ranker. Three scoring layers:
+  (1) Hard disqualifiers: eliminate consulting-only careers, keyword stuffers
+      (AI skills + non-technical titles), honeypots (impossible profile data),
+      and CV/speech-only domains. ~30-40% of pool removed before any ML.
+  (2) Hybrid score: 35% semantic cosine similarity (all-MiniLM-L6-v2, local ONNX)
+      against a pre-computed JD embedding + 45% structured rule scoring
+      (career quality, must-have skill matching against concept clusters,
+      experience band, location, education tier).
+  (3) Behavioral multiplier (multiplicative, not additive): compounds recency,
+      response rate, interview completion, notice period, GitHub activity.
+      A dead profile cannot rank high regardless of skill match.
+  Runtime: ~2-3 min for 100K candidates on CPU. No API calls during ranking.
+
+# ============================================================================
+# Declarations
+# ============================================================================
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true

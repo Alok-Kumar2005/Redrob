@@ -1,0 +1,7 @@
+{
+  "model_name": "all-MiniLM-L6-v2",
+  "model_path": "models\\all-MiniLM-L6-v2",
+  "embedding_dim": 384,
+  "jd_text_length": 4834,
+  "groq_enriched": true
+}

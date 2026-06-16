@@ -1,0 +1,12 @@
+sentence-transformers==3.3.1
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.1
+streamlit==1.37.1
+langchain-groq==0.2.0
+langchain-core==0.3.0
+python-dateutil==2.9.0
+optimum[onnxruntime]==1.21.4
+onnxruntime==1.19.2
+torch==2.4.1
+transformers==4.44.2
